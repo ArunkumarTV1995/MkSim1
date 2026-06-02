@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manu Trading Prototype (Modular)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Manu Trading Prototype</h1>
+
+<div class="info">
+  Money: <span id="money" class="highlight"></span> |
+  Inventory: <span id="invUsed"></span>/<span id="invCap"></span>
+</div>
+
+<div class="row">
+  <div class="panel">
+    <h2>Vendor</h2>
+    <label>Select Vendor:
+      <select id="vendorSelect"></select>
+    </label>
+
+    <h3>Sells (You Buy)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+          <th>Stock</th>
+          <th>Qty</th>
+          <th>Buy</th>
+        </tr>
+      </thead>
+      <tbody id="sellTableBody"></tbody>
+    </table>
+
+    <h3>Buys (You Sell)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+          <th>Needs</th>
+          <th>Qty</th>
+          <th>Sell</th>
+        </tr>
+      </thead>
+      <tbody id="buyTableBody"></tbody>
+    </table>
+  </div>
+
+  <div class="panel chat-panel">
+    <h2>Talk to Vendor</h2>
+    <div id="chatStatus" class="chat-status"></div>
+    <div id="chatMessages" class="chat-messages"></div>
+    <form id="chatForm" class="chat-form">
+      <input type="text" id="chatInput" placeholder="Say something to the vendor..." autocomplete="off">
+      <button type="submit" id="chatSendBtn">Send</button>
+    </form>
+  </div>
+
+  <div class="panel">
+    <h2>Inventory</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Qty</th>
+        </tr>
+      </thead>
+      <tbody id="inventoryTableBody"></tbody>
+    </table>
+  </div>
+</div>
+
+<div class="panel" style="margin-top:15px;">
+  <h2>Log</h2>
+  <div id="log" class="log"></div>
+</div>
+<button id="nextDayBtn">Next Day</button>
+<script type="module" src="ui.js"></script>
+</body>
+</html>

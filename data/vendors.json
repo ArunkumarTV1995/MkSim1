@@ -1,0 +1,110 @@
+{
+  "vendors": [
+    {
+      "id": "fruit_veg",
+      "name": "Fruit & Veg Seller",
+      "sells": [
+        { "name": "Apple",            "basePrice": 3, "price": 3, "stock": 10, "maxStock": 20 },
+        { "name": "Banana",           "basePrice": 4, "price": 4, "stock": 8,  "maxStock": 18 },
+        { "name": "Carrot",           "basePrice": 2, "price": 2, "stock": 12, "maxStock": 20 },
+        { "name": "Potato",           "basePrice": 2, "price": 2, "stock": 12, "maxStock": 20 },
+        { "name": "Tomato",           "basePrice": 3, "price": 3, "stock": 10, "maxStock": 18 },
+        { "name": "Onion",            "basePrice": 2, "price": 2, "stock": 12, "maxStock": 20 },
+        { "name": "Watermelon Slice", "basePrice": 5, "price": 5, "stock": 4,  "maxStock": 10 }
+      ],
+      "buys": [
+        { "name": "Water Bottle", "basePrice": 5,  "price": 5,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Rope",         "basePrice": 10, "price": 10, "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Flour Bag",    "basePrice": 6,  "price": 6,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Metal Pipe",   "basePrice": 9,  "price": 9,  "needs": 2, "dailyDemand": 1, "baselineDemand": 4 }
+      ]
+    },
+
+    {
+      "id": "blacksmith",
+      "name": "Blacksmith",
+      "sells": [
+        { "name": "Iron Sword",   "basePrice": 25, "price": 25, "stock": 2, "maxStock": 4 },
+        { "name": "Hammer",       "basePrice": 15, "price": 15, "stock": 3, "maxStock": 6 },
+        { "name": "Pickaxe",      "basePrice": 20, "price": 20, "stock": 2, "maxStock": 5 },
+        { "name": "Shovel",       "basePrice": 18, "price": 18, "stock": 2, "maxStock": 5 },
+        { "name": "Iron Nails",   "basePrice": 5,  "price": 5,  "stock": 15, "maxStock": 25 },
+        { "name": "Metal Shield", "basePrice": 30, "price": 30, "stock": 1, "maxStock": 3 },
+        { "name": "Axe",          "basePrice": 22, "price": 22, "stock": 2, "maxStock": 4 }
+      ],
+      "buys": [
+        { "name": "Iron Scrap",   "basePrice": 6,  "price": 6,  "needs": 4, "dailyDemand": 1, "baselineDemand": 8 },
+        { "name": "Steel Rod",    "basePrice": 11, "price": 11, "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Copper Scrap", "basePrice": 5,  "price": 5,  "needs": 4, "dailyDemand": 1, "baselineDemand": 8 },
+        { "name": "Matches",      "basePrice": 5,  "price": 5,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 }
+      ]
+    },
+
+    {
+      "id": "metal_seller",
+      "name": "Metal Seller",
+      "sells": [
+        { "name": "Copper Scrap",    "basePrice": 3,  "price": 3,  "stock": 15, "maxStock": 20 },
+        { "name": "Iron Scrap",      "basePrice": 4,  "price": 4,  "stock": 12, "maxStock": 18 },
+        { "name": "Steel Rod",       "basePrice": 8,  "price": 8,  "stock": 5,  "maxStock": 8  },
+        { "name": "Aluminum Sheet",  "basePrice": 12, "price": 12, "stock": 4,  "maxStock": 8  },
+        { "name": "Old Battery",     "basePrice": 6,  "price": 6,  "stock": 6,  "maxStock": 12 },
+        { "name": "Broken Phone",    "basePrice": 10, "price": 10, "stock": 3,  "maxStock": 6  },
+        { "name": "Metal Pipe",      "basePrice": 7,  "price": 7,  "stock": 8,  "maxStock": 14 }
+      ],
+      "buys": [
+        { "name": "Iron Nails",   "basePrice": 7,  "price": 7,  "needs": 4, "dailyDemand": 1, "baselineDemand": 8 },
+        { "name": "Metal Shield", "basePrice": 18, "price": 18, "needs": 2, "dailyDemand": 1, "baselineDemand": 4 },
+        { "name": "Rope",         "basePrice": 10, "price": 10, "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Aluminum Sheet","basePrice": 15, "price": 15, "needs": 2, "dailyDemand": 1, "baselineDemand": 4 }
+      ]
+    },
+
+    {
+      "id": "bakery",
+      "name": "Bakery",
+      "sells": [
+        { "name": "Bread Loaf", "basePrice": 5, "price": 5, "stock": 10, "maxStock": 20 },
+        { "name": "Bun",        "basePrice": 3, "price": 3, "stock": 12, "maxStock": 22 },
+        { "name": "Cake Slice", "basePrice": 8, "price": 8, "stock": 5,  "maxStock": 10 },
+        { "name": "Butter",     "basePrice": 6, "price": 6, "stock": 5,  "maxStock": 10 },
+        { "name": "Sugar Pack", "basePrice": 4, "price": 4, "stock": 8,  "maxStock": 14 },
+        { "name": "Egg Tray",   "basePrice": 7, "price": 7, "stock": 4,  "maxStock": 8  },
+        { "name": "Flour Bag",  "basePrice": 4, "price": 4, "stock": 10, "maxStock": 18 }
+      ],
+      "buys": [
+        { "name": "Apple",      "basePrice": 5,  "price": 5,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Water Bottle","basePrice": 5,  "price": 5,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Tea Leaves", "basePrice": 8,  "price": 8,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Carrot",     "basePrice": 4,  "price": 4,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Potato",     "basePrice": 4,  "price": 4,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Onion",      "basePrice": 3,  "price": 3,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Spice Bag",  "basePrice": 9,  "price": 9,  "needs": 2, "dailyDemand": 1, "baselineDemand": 4 }
+      ]
+    },
+
+    {
+      "id": "general_store",
+      "name": "General Store",
+      "sells": [
+        { "name": "Rope",       "basePrice": 8,  "price": 8,  "stock": 6,  "maxStock": 14 },
+        { "name": "Cloth Roll", "basePrice": 10, "price": 10, "stock": 6,  "maxStock": 12 },
+        { "name": "Water Bottle","basePrice": 4, "price": 4,  "stock": 10, "maxStock": 20 },
+        { "name": "Matches",    "basePrice": 3,  "price": 3,  "stock": 14, "maxStock": 22 },
+        { "name": "Soap",       "basePrice": 5,  "price": 5,  "stock": 8,  "maxStock": 14 },
+        { "name": "Tea Leaves", "basePrice": 6,  "price": 6,  "stock": 6,  "maxStock": 14 },
+        { "name": "Spice Bag",  "basePrice": 7,  "price": 7,  "stock": 4,  "maxStock": 10 }
+      ],
+      "buys": [
+        { "name": "Bread Loaf",  "basePrice": 7,  "price": 7,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Banana",      "basePrice": 6,  "price": 6,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Old Battery", "basePrice": 8,  "price": 8,  "needs": 2, "dailyDemand": 1, "baselineDemand": 4 },
+        { "name": "Tomato",      "basePrice": 5,  "price": 5,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Bun",         "basePrice": 5,  "price": 5,  "needs": 3, "dailyDemand": 1, "baselineDemand": 6 },
+        { "name": "Broken Phone","basePrice": 13, "price": 13, "needs": 2, "dailyDemand": 1, "baselineDemand": 4 },
+        { "name": "Soap",        "basePrice": 7,  "price": 7,  "needs": 2, "dailyDemand": 1, "baselineDemand": 4 },
+        { "name": "Cloth Roll",  "basePrice": 13, "price": 13, "needs": 2, "dailyDemand": 1, "baselineDemand": 4 }
+      ]
+    }
+  ]
+}
